@@ -3,7 +3,7 @@
 ## Architecture
 
 <p align="center">
-  <img src="D-ICMR_architecture.svg" width="90%" alt="D-ICMR architecture">
+  <img src="D-ICMR_architecture.svg" width="60%" alt="D-ICMR architecture">
 </p>
 
 *Figure 1: Overview of D-ICMR. [Caption: encoder → BIRCH → merging.]* 
