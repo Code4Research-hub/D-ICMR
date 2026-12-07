@@ -87,7 +87,3 @@ Console output is mirrored to `results/tables_output_v10_<YYYYMMDD_HHMMSS>.txt`,
   year    = {[year]}
 }
 ```
-
-## License
-
-[MIT / other]
