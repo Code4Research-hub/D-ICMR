@@ -262,7 +262,7 @@ def label_aware_hierarchical_merging(clusters, adj_csr, degrees, num_edges, labe
 
 def run_single(dataset_name, lam, alp, seed, device, epochs, base_model,
                merge_iterations, min_q_gain, allow_nmi_decrease):
-    """Run DGCluster for a single configuration and return all metrics."""
+    """Run D-ICMR for a single configuration and return all metrics."""
     # Set seeds
     torch.manual_seed(seed)
     random.seed(seed)
@@ -385,7 +385,7 @@ if __name__ == '__main__':
     total_runs = len(datasets) * len(LAMBDAS) * len(SEEDS)
     current_run = 0
 
-    print(f'DGCluster: Multi-Scale + Label-Aware Hierarchical Merging')
+    print(f'D-ICMR: Multi-Scale + Label-Aware Hierarchical Merging')
     print(f'Running {total_runs} configurations')
     print(f'Merge iterations: {merge_iterations}')
     print(f'Min Q gain: {min_q_gain}')
