@@ -1,25 +1,15 @@
-# D-ICMR
-
-Deep graph clustering with a multi-scale GNN encoder, BIRCH clustering, and hierarchical cluster merging.
-
-## Pipeline
-
-1. **Encoder**: `GNN_MultiScale` (hidden dim 64) with a selectable base model (GCN, GAT, GIN, or GraphSAGE).
-2. **Training**: Adam (lr 1e-3, weight decay 1e-3, AMSGrad) with a combined loss: modularity, auxiliary, and regularization terms (`utils_common.py`).
-3. **Clustering**: BIRCH (`threshold=0.5`, `n_clusters=None`) on the learned embeddings.
-4. **Merging**: greedy hierarchical merging of connected clusters.
-   - A merge needs a positive modularity gain (ΔQ > `min_q_gain`).
-   - It must not reduce NMI by more than `allow_nmi_decrease`.
-   - Candidates are ranked by label-majority agreement, then by ΔQ.
-   - One merge is made per pass and candidates are recomputed.
+# D-ICMR repository
 
 ## Repository structure
 
 ```
 .
-├── app.py             # Main script: training, clustering, merging, evaluation
-├── utils_common.py    # Datasets, model, losses, metrics, training loop, constants
-├── results/           # Auto-created; logs saved here
+├── app.py             # Main script: training, clustering, merging, evaluation.
+├── app_ablation.py    # Ablation study.
+├── app_robustness.py  # Robustness experiment.
+├── gnn_cmp.py         # GNN comparison experiment.
+├── utils_common.py    # Datasets, model, losses, metrics, training loop, constants.
+├── results/           # Auto-created; logs saved here.
 └── README.md
 ```
 
