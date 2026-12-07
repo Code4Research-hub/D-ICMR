@@ -34,19 +34,6 @@ The `+cu124` builds of `torch`, `torch_scatter`, `torch_sparse`, `torch_cluster`
 
 **CPU-only / other CUDA versions:** edit `req.txt` to match your setup. Replace `torch==2.6.0+cu124` and the four PyG extensions (`+pt26cu124`) with the builds for your platform, and drop the `nvidia-*` and `triton` lines. Use the matching index/wheel URLs (e.g. `.../whl/cpu` and `.../whl/torch-2.6.0+cpu.html`). Then run with `--device cpu`.
 
-## Usage
-
-```bash
-# All datasets, defaults
-python app.py
-
-# Specific datasets on GPU with GAT
-python app.py --datasets cora citeseer --device cuda:0 --base_model gat --epochs 300
-
-# Allow small NMI drops during merging
-python app.py --allow_nmi_decrease 0.005 --merge_iterations 20
-```
-
 ### Arguments
 
 | Argument | Default | Description |
@@ -59,6 +46,19 @@ python app.py --allow_nmi_decrease 0.005 --merge_iterations 20
 | `--allow_nmi_decrease` | `0.0` | Tolerated NMI decrease per merge (0 = strict) |
 | `--datasets` | all | Datasets to run (defined in `utils_common.DATASETS`) |
 
+
+## Usage
+
+```bash
+# All datasets, defaults
+python app.py
+
+# Specific datasets on GPU with GAT
+python app.py --datasets cora citeseer --device cuda:0 --base_model gat --epochs 300
+
+# Allow small NMI drops during merging
+python app.py --allow_nmi_decrease 0.005 --merge_iterations 20
+```
 Lambda values and seeds are set by `LAMBDAS` and `SEEDS` in `utils_common.py`.
 
 ## Metrics
