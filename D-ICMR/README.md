@@ -48,7 +48,7 @@ The `+cu124` builds of `torch`, `torch_scatter`, `torch_sparse`, `torch_cluster`
 
 
 ## Usage
-
+### For executing the main D-ICMR framework
 ```bash
 # All datasets, defaults
 python app.py
