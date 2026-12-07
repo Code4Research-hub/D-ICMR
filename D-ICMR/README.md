@@ -82,7 +82,7 @@ Console output is mirrored to `results/tables_output_v10_<YYYYMMDD_HHMMSS>.txt`,
 ```bibtex
 @article{[key],
   title   = {[title]},
-  author  = {Panigrahi, Shashwat Kumar and Bhattacharjee, Panthadeep},
+  author  = {Panigrahi, Shashwat Kumar, Chakraborty, Souvik, Gaurav, Shreyash and Bhattacharjee, Panthadeep},
   journal = {[venue]},
   year    = {[year]}
 }
