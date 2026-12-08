@@ -180,6 +180,22 @@ python gnn_cmp.py --models gcn gat --datasets cora citeseer --lam 0.8
 
 **Output:** (1) Q, C, NMI, F1 per model averaged over datasets, (2) NMI / F1 per model per dataset, (3) full metrics per dataset.
 
+## Datasets
+
+We use publicly available benchmark datasets downloaded from the [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/) library. They are downloaded automatically on first run, so internet access is needed once.
+
+| Dataset | CLI name | PyG loader | Nodes | Edges* | Features | Classes |
+|---|---|---|---:|---:|---:|---:|
+| Cora | `cora` | `Planetoid` | 2,708 | 10,556 | 1,433 | 7 |
+| CiteSeer | `citeseer` | `Planetoid` | 3,327 | 9,104 | 3,703 | 6 |
+| PubMed | `pubmed` | `Planetoid` | 19,717 | 88,648 | 500 | 3 |
+| Amazon Computers | `computers` | `Amazon` | 13,752 | 491,722 | 767 | 10 |
+| Amazon Photo | `photo` | `Amazon` | 7,650 | 238,162 | 745 | 8 |
+| Coauthor CS | `coauthorcs` | `Coauthor` | 18,333 | 163,788 | 6,805 | 15 |
+| Coauthor Physics | `coauthorphysics` | `Coauthor` | 34,493 | 495,924 | 8,415 | 5 |
+
+\*Directed edge count as stored in PyG's `edge_index` (each undirected edge is counted twice).
+
 ## Citation
 
 ```bibtex
