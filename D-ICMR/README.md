@@ -194,8 +194,6 @@ We use publicly available benchmark datasets downloaded from the [PyTorch Geomet
 | Coauthor CS | `coauthorcs` | `Coauthor` | 18,333 | 163,788 | 6,805 | 15 |
 | Coauthor Physics | `coauthorphysics` | `Coauthor` | 34,493 | 495,924 | 8,415 | 5 |
 
-\*Directed edge count as stored in PyG's `edge_index` (each undirected edge is counted twice).
-
 ## Citation
 
 ```bibtex
